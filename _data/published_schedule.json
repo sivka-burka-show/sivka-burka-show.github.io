@@ -1,5 +1,5 @@
 {
-  "version": "8a6c9ffddbed3437ac0021f9b39f097b5ae030b20131c5bbfcbfaa2789b5d4ad",
+  "version": "94752e497fc26f3ef6db8ffc9fb1aff68d43270f43554fb56f2dcebdcff52333",
   "items": [
     {
       "day": "2026-12-12",
@@ -8,14 +8,6 @@
       "venue": "Сельский дом культуры Горки-10",
       "address": "посёлок Горки-10, 25А",
       "ticket": "https://biletof.com/choose/?ra=19588&elem=0&var=1&frame=1&ysclid=mwsdyrragk422108474"
-    },
-    {
-      "day": "2026-12-13",
-      "time": "12:00",
-      "city": "Пушкино",
-      "venue": "Дом культуры Пушкино",
-      "address": "ул. Некрасова д.3",
-      "ticket": "https://iframeab-pre7143.intickets.ru/seance/77872097/"
     },
     {
       "day": "2026-12-27",
