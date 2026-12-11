@@ -1,14 +1,6 @@
 {
-  "version": "94752e497fc26f3ef6db8ffc9fb1aff68d43270f43554fb56f2dcebdcff52333",
+  "version": "fd81f4b3570c113e98769be103a88b3ab1c9d2edb89a8a0c189b8bfce47abc62",
   "items": [
-    {
-      "day": "2026-12-12",
-      "time": "12:00",
-      "city": "Посёлок Горки-10",
-      "venue": "Сельский дом культуры Горки-10",
-      "address": "посёлок Горки-10, 25А",
-      "ticket": "https://biletof.com/choose/?ra=19588&elem=0&var=1&frame=1&ysclid=mwsdyrragk422108474"
-    },
     {
       "day": "2026-12-27",
       "time": "12:00",
