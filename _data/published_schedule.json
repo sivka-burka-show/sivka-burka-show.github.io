@@ -1,14 +1,6 @@
 {
-  "version": "fd81f4b3570c113e98769be103a88b3ab1c9d2edb89a8a0c189b8bfce47abc62",
+  "version": "01b71c1ebdb5cd7ebba2cc1cd7fb4fcc76622b983c815548bb41fe0c3ab2ce5f",
   "items": [
-    {
-      "day": "2026-12-27",
-      "time": "12:00",
-      "city": "Дедовск",
-      "venue": "Дедовский ДК",
-      "address": "г. Дедовск, ул. Гагарина, д. 14",
-      "ticket": "https://www.afisha.ru/w/session/138044726/3a97175b-c553-431f-9569-31a1da1c4de5/https"
-    },
     {
       "day": "2026-12-27",
       "time": "15:00",
