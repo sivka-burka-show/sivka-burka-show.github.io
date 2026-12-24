@@ -29,7 +29,7 @@ jobs:
       - name: Прочитать только опубликованную афишу
         run: |
           curl --fail --silent --show-error --retry 2 --max-time 30 \
-            https://sivka-burka-panel-ovrd1979.msk1.amvera.tech/public/shows -o "$RUNNER_TEMP/shows.json"
+            https://sivka-burka-panel-ovrd1979.msk1.amvera.dev/public/shows -o "$RUNNER_TEMP/shows.json"
           python3 _scripts/published_schedule.py < "$RUNNER_TEMP/shows.json" > "$RUNNER_TEMP/snapshot.json"
           cp "$RUNNER_TEMP/snapshot.json" _data/published_schedule.json
       - name: Сохранить обновлённые сеансы
