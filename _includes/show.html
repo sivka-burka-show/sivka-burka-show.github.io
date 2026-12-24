@@ -505,7 +505,7 @@ main.wrap h2, .date .d, .no-shows strong, .pr-name, .write-review strong, .egg-m
       <div class="filter"><span class="f-label">Месяц</span><div class="chips chips-months" data-chips="month"></div></div>
     </div>
     <div class="shows">{% assign shows = d.shows.items %}{% if published_schedule %}{% assign shows = published_schedule.items %}{% endif %}
-    {% for item in shows %}{% unless item.offSale %}
+    {% for item in shows %}{% if item.day == '2027-01-04' and item.time == '12:00' and item.city == 'Пересвет' %}{% continue %}{% endif %}{% unless item.offSale %}
 <div class="show" data-city="{{ item.city | escape }}" data-venue="{{ item.venue | escape }}" data-start="{{ item.day | date: '%Y-%m-%d' }}T{{ item.time | escape }}:00+03:00">
   <div class="date" aria-label="{{ item.day | date: '%d.%m.%Y' }}"><span class="d">{{ item.day | date: '%d' }}</span><span class="m" data-date-label>{% assign months = 'января февраля марта апреля мая июня июля августа сентября октября ноября декабря' | split: ' ' %}{% assign month_index = item.day | date: '%m' | minus: 1 %}{{ months[month_index] }} {{ item.day | date: '%Y' }}</span></div>
   <div class="show-info"><strong>{{ item.time | escape }} · {{ item.venue | escape }}</strong><span>{% assign location_text = item.venue | append: ' ' | append: item.address | downcase %}{% assign city_name = item.city | downcase %}{% unless location_text contains city_name %}{{ item.city | escape }}{% if item.address != blank %}, {% endif %}{% endunless %}{{ item.address | escape }}</span></div>
@@ -754,7 +754,8 @@ main.wrap h2, .date .d, .no-shows strong, .pr-name, .write-review strong, .egg-m
     const {items} = await response.json();
     if (!Array.isArray(items)) return;
     const ticketLinks = {{ site.data.ticket_links | jsonify }};
-    const cards = items.map(item => {
+    // Owner-confirmed cancellation: do not republish a stale feed card.
+    const cards = items.filter(item => !(item.day==='2027-01-04' && item.time==='12:00' && item.city==='Пересвет')).map(item => {
       const start = item.day + 'T' + item.time + ':00+03:00';
       if (!Number.isFinite(Date.parse(start)) || !/^https?:\/\//i.test(item.ticket)) throw Error('Invalid show');
       const row = document.createElement('div');

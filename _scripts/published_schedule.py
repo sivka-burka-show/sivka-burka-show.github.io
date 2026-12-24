@@ -12,7 +12,8 @@ def snapshot(feed):
         raise ValueError("The panel has no published schedule")
     shows = []
     for item in items:
-        if item.get("offSale"):
+        # Owner-confirmed cancellation: protect the static schedule from stale feed data.
+        if item.get("offSale") or (item.get("day") == "2027-01-04" and item.get("time") == "12:00" and item.get("city") == "Пересвет"):
             continue
         show = {key: item.get(key, "") for key in ("day", "time", "city", "venue", "address", "ticket")}
         if not all(isinstance(value, str) for value in show.values()):
