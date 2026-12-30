@@ -13,7 +13,7 @@ def snapshot(feed):
     shows = []
     for item in items:
         # Owner-confirmed cancellation: protect the static schedule from stale feed data.
-        if item.get("offSale") or (item.get("day") == "2027-01-04" and item.get("time") == "12:00" and item.get("city") == "Пересвет"):
+        if item.get("offSale") or (item.get("day") == "2027-01-04" and item.get("time") == "12:00" and item.get("city") == "Пересвет") or (item.get("day") == "2027-01-03" and item.get("time") == "12:00" and item.get("city") == "Талдом"):
             continue
         show = {key: item.get(key, "") for key in ("day", "time", "city", "venue", "address", "ticket")}
         if not all(isinstance(value, str) for value in show.values()):
