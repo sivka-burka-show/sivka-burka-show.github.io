@@ -1,5 +1,5 @@
 {
-  "version": "87c730b5c4d2080c778a8a0b297c3360faecdf3b2f0f3bdcf47947d8342f5c8e",
+  "version": "58cc38c3619d4bf9565c5889e4f6f6e1d982a03df7886d9896993311b572ed35",
   "items": [
     {
       "day": "2026-12-27",
@@ -8,14 +8,6 @@
       "venue": "Дедовский ДК",
       "address": "г. Дедовск, ул. Гагарина, д. 14",
       "ticket": "https://www.afisha.ru/w/session/138044728/3a97175b-c553-431f-9569-31a1da1c4de5/https"
-    },
-    {
-      "day": "2027-01-03",
-      "time": "12:00",
-      "city": "Талдом",
-      "venue": "РДК, г. Талдом",
-      "address": "Московская область, г. Талдом, ул. Победы, д. 10",
-      "ticket": "https://iframeab-pre12305.intickets.ru/seance/77960299"
     },
     {
       "day": "2027-03-31",
